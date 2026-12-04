@@ -7,7 +7,7 @@ namespace NagerDateSDK\DTOs\Country;
 /**
  * Detailed information about a country, including neighboring countries.
  */
-final class InfoWithBordersDto extends \Dmorenof\SdkRuntime\DTO
+final class InfoWithBordersDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'commonName',
@@ -45,7 +45,7 @@ final class InfoWithBordersDto extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'borders' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->borders = $value === null ? null : new \NagerDateSDK\Collections\Country\InfoWithBordersDto\BordersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \NagerDateSDK\DTOs\Country\InfoDto::class)) : parent::assignMember($name, $value),
+            'borders' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->borders = $value === null ? null : new \NagerDateSDK\Collections\Country\InfoWithBordersDto\BordersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \NagerDateSDK\DTOs\Country\InfoDto::class)) : parent::assignMember($name, $value),
             'commonName' => is_string($value) ? $this->commonName = $value : parent::assignMember($name, $value),
             'countryCode' => is_string($value) ? $this->countryCode = $value : parent::assignMember($name, $value),
             'nativeName' => is_string($value) ? $this->nativeName = $value : parent::assignMember($name, $value),

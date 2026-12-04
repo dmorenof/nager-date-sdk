@@ -7,7 +7,7 @@ namespace NagerDateSDK\DTOs\Country;
 /**
  * Represents a country supported by the Nager.Date API.
  */
-final class V4Dto extends \Dmorenof\SdkRuntime\DTO
+final class V4Dto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'countryCode',

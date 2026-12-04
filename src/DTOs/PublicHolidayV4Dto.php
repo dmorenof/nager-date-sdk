@@ -7,7 +7,7 @@ namespace NagerDateSDK\DTOs;
 /**
  * Represents a public holiday.
  */
-final class PublicHolidayV4Dto extends \Dmorenof\SdkRuntime\DTO
+final class PublicHolidayV4Dto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'countryCode',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace NagerDateSDK\DTOs;
 
-final class ProblemDetails extends \Dmorenof\SdkRuntime\DTO
+final class ProblemDetails extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'status' => [

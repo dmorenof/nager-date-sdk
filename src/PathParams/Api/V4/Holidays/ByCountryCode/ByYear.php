@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace NagerDateSDK\PathParams\Api\V4\Holidays\ByCountryCode;
 
-final class ByYear extends \Dmorenof\SdkRuntime\DTO
+final class ByYear extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'countryCode',

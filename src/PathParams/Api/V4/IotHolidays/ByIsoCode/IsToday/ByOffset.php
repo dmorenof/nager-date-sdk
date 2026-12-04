@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace NagerDateSDK\PathParams\Api\V4\IotHolidays\ByIsoCode\IsToday;
 
-final class ByOffset extends \Dmorenof\SdkRuntime\DTO
+final class ByOffset extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'isoCode',
