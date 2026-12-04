@@ -7,7 +7,7 @@ namespace NagerDateSDK\DTOs;
 /**
  * Version information.
  */
-final class VersionInfoDto extends \Dmorenof\SdkRuntime\DTO
+final class VersionInfoDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

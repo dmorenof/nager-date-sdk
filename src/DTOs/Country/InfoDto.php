@@ -7,7 +7,7 @@ namespace NagerDateSDK\DTOs\Country;
 /**
  * Detailed information about a country.
  */
-final class InfoDto extends \Dmorenof\SdkRuntime\DTO
+final class InfoDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'commonName',
